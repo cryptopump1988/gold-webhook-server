@@ -9,6 +9,19 @@
     "tp2": "3651.85",
     "tp3": "3670.91",
     "chart_url": "/chart-image?signal=BUY&entry=3613.74&sl=3594.68&tp1=3632.80&tp2=3651.85&tp3=3670.91",
+    "time": "01 Dec 2026, 20:22 UTC",
+    "time_unix": 1796156520
+  },
+  {
+    "symbol": "XAUUSD",
+    "signal": "BUY",
+    "kind": "touch",
+    "entry": "3613.74",
+    "sl": "3594.68",
+    "tp1": "3632.80",
+    "tp2": "3651.85",
+    "tp3": "3670.91",
+    "chart_url": "/chart-image?signal=BUY&entry=3613.74&sl=3594.68&tp1=3632.80&tp2=3651.85&tp3=3670.91",
     "time": "01 Dec 2026, 20:20 UTC",
     "time_unix": 1796156400
   },
@@ -1285,18 +1298,5 @@
     "chart_url": "/chart-image?signal=SELL&entry=3566.39&sl=3590.98&tp1=3541.80&tp2=3517.21&tp3=3492.62",
     "time": "26 Nov 2026, 01:32 UTC",
     "time_unix": 1795656720
-  },
-  {
-    "symbol": "XAUUSD",
-    "signal": "SELL",
-    "kind": "touch",
-    "entry": "3566.39",
-    "sl": "3590.98",
-    "tp1": "3541.80",
-    "tp2": "3517.21",
-    "tp3": "3492.62",
-    "chart_url": "/chart-image?signal=SELL&entry=3566.39&sl=3590.98&tp1=3541.80&tp2=3517.21&tp3=3492.62",
-    "time": "26 Nov 2026, 01:11 UTC",
-    "time_unix": 1795655460
   }
 ]
